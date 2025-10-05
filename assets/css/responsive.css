@@ -1,0 +1,193 @@
+@media (max-width: 768px) {
+
+    .container{
+        width: 100%;
+    }
+
+    #nav{
+        padding: 15px 30px;
+    }
+    #nav .row {
+        justify-content: space-between;
+        align-items: center;
+    }
+    #nav .menu{
+        display: none;
+    }
+    #nav .authenticaton{
+        display: none;
+    }
+    #nav .mobile-menu{
+        display: block;
+    }
+    #banner .text{
+        width: 100%;
+    }
+    #banner .image{
+        width: 100%;
+        padding: 30px;
+    }
+    #banner .row {
+        flex-direction: column;
+    }
+    #banner {
+        padding: 40px 20px;
+    }
+    #banner h2{
+        font-size: 34px;
+    }
+    #banner h2 span{
+        color: #4CAF4F;
+    }
+
+    #logo {
+        padding: 25px 0;
+    }
+
+    #logo .container {
+        width: 100%;
+        padding: 0 15px;
+    }
+
+    #logo .container .hp {
+        width: 100%;
+        height: auto;
+    }
+
+    #logo .hp h3 {
+        font-size: 24px;
+        margin-bottom: 10px;
+        text-align: center;
+        color: black;
+    }
+
+    #logo .hp p {
+        font-size: 14px;
+        margin-bottom: 15px;
+        text-align: center;
+        color: #00000095;
+    }
+
+    #logo .row {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    #card {
+        padding: 5px 10px; 
+    }
+    #card .card-1,
+    #card .card-2,
+    #card .card-3 {
+        width: 100%;          
+        margin: 10px 50px;     
+        box-sizing: border-box;
+    }
+
+
+
+    #banner-4 .text a,
+    #banner-2 .text a {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        padding: 10px 20px;
+        white-space: nowrap;
+        height: 45px;
+    }
+    #banner-2 .text,
+    #banner-2 .image {
+        width: 100%;
+        text-align: center;
+    }
+    #banner-2 {
+        padding: 30px 20px;
+    }
+    #banner-2 .text a {
+        display: inline-block;
+        margin-top: 16px;
+    }
+
+
+
+    #banner-3 {
+        padding: 40px 20px;
+    }
+    #banner-3 .row {
+        align-items: flex-start;
+    }
+    #banner-3 .text-3,
+    #banner-3 .number {
+        width: 100%;
+        text-align: center;
+    }
+    #banner-3 .number {
+        flex-direction: column;
+        align-items: center;
+    }
+    #banner-3 .number .image {
+        width: 100%;
+        justify-content: center;
+    }
+    
+
+
+    #banner-4 .text,
+    #banner-4 .image {
+        width: 100%;
+        text-align: center;
+    }
+    #banner-4 {
+        padding: 30px 20px;
+    }
+    #banner-4 .text a {
+        display: inline-block;
+    }
+
+    #banner-5 {
+        padding: 30px 20px;
+    }
+    #banner-5 .text,
+    #banner-5 .image {
+        width: 100%;
+        text-align: center;
+    }
+    #banner-5 .png {
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 12px;
+        column-gap: 12px;
+    }
+
+    #text-3 .container p {
+        padding: 0 20px;
+        font-size: 16px;
+    }
+
+
+    #last-card .row {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+    #last-card .card-1,
+    #last-card .card-2,
+    #last-card .card-3 {
+        width: 70%;
+        margin: 0;
+    box-shadow: rgba(0, 0, 0, 0.18) 0px 2px 4px;
+    padding: 40px;
+    text-align: center;
+    margin: 0 20px;
+    background-color: var(--neutral-silver);
+    }
+
+    #text-4 .container h3 {
+        margin-top: 40px;
+        font-size: 20px;
+    }
+
+}
